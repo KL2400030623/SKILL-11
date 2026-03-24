@@ -1,0 +1,86 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: #333;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* Cards */
+.card {
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  transition: 0.3s;
+  border-left: 6px solid #667eea;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Links (Dashboard buttons) */
+a {
+  display: block;
+  padding: 12px;
+  margin: 12px 0;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  transition: 0.3s;
+}
+
+a:hover {
+  background: linear-gradient(to right, #43cea2, #185a9d);
+}
+
+/* Button */
+button {
+  padding: 10px 15px;
+  margin: 10px 5px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: linear-gradient(to right, #f7971e, #ffd200);
+}
+
+/* Dropdown */
+select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Back link */
+.back {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #0072ff;
+  font-weight: bold;
+}
